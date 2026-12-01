@@ -6,6 +6,27 @@
   "aplicaciones": [
     {
       "id": 1,
+      "nombre": "XPlay TV-Ultima Version",
+      "descripcion": "XPlay Ultima version.",
+      "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/Xplay-new.jpg",
+      "urlDescarga": "https://github.com/ABREGUR2011/tvapps/raw/refs/heads/main/apks/XPLAY-ultimo.apk",
+      "version": "25",
+      "paquete": "com.xtv.xtvNuevo",
+      "tamano": "9.14 MB"
+    },
+  {
+      "id": 2,
+      "nombre": "Silver Play",
+      "descripcion": "Silver Play",
+      "urlIcono": "https://github.com/ABREGUR2011/tvapps/blob/main/icons/Silver%20Play.jpg",
+      "urlDescarga": "https://github.com/ABREGUR2011/tvapps/raw/refs/heads/main/apks/Silver%20Play%201.0.apk",
+      "version": "1.0",
+      "paquete": "com.lateledetodos.betalistas",
+      "tamano": "12.07 MB"
+    },
+    
+    {
+      "id": 3,
       "nombre": "XPlay TV",
       "descripcion": "XPlay Ultima version.",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/XPLAY.png",
@@ -15,7 +36,7 @@
       "tamano": "45.2 MB"
     },
     {
-      "id": 2,
+      "id": 4,
       "nombre": "XPlay TV Box",
       "descripcion": "XPlay version para Tv Box.",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/XPLAY.png",
@@ -25,7 +46,7 @@
       "tamano": "52.8 MB"
     },
     {
-      "id": 3,
+      "id": 5,
       "nombre": "TV Digital",
       "descripcion": "TV Pelis y Series.",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/TV.jpg",
@@ -35,7 +56,7 @@
       "tamano": "18.5 MB"
     },
     {
-      "id": 4,
+      "id": 6,
       "nombre": "SmartTube",
       "descripcion": "Youtube Premium",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/smarttube-icons-v0-p5j923xbk73f1.png",
@@ -45,7 +66,7 @@
       "tamano": "33.19MB"
     },
     {
-      "id": 5,
+      "id": 7,
       "nombre": "XML Movies TV",
       "descripcion": "Pelis y Series.",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/mxl.png",
@@ -55,7 +76,7 @@
       "tamano": "18.5 MB"
     },
     {
-      "id": 6,
+      "id": 8,
       "nombre": "XML Movies Celular",
       "descripcion": "Pelis y Series",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/mxl.png",
