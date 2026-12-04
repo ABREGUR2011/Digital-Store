@@ -84,6 +84,16 @@
       "version": "2.5.1-phones",
       "paquete": "tv.mxlmovies.app",
       "tamano": "40.72MB"
+    },
+    {
+      "id": 8,
+      "nombre": "Hyper Tv Launcher",
+      "descripcion": "Launcher Propio",
+      "urlIcono": "https://github.com/ABREGUR2011/tvapps/blob/main/icons/HyperTV%20Launcher.jpg",
+      "urlDescarga": "https://github.com/ABREGUR2011/tvapps/blob/main/apks/HyperTV%20Launcher%201.0.apk",
+      "version": "1.0",
+      "paquete": "com.example",
+      "tamano": "23.39MB"
     }
   ]
 }
