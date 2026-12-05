@@ -81,9 +81,9 @@
       "nombre": "Hyper Tv Launcher",
       "descripcion": "Launcher Propio",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/HyperTV%20Launcher.jpg",
-      "urlDescarga": "https://github.com/ABREGUR2011/tvapps/blob/main/apks/HyperTV%20Launcher%201.0.apk",
+      "urlDescarga": "https://github.com/ABREGUR2011/tvapps/raw/refs/heads/main/apks/HyperTV%20Launcher%201.0.apk",
       "version": "1.0",
-      "tamano": "23.39MB"
+      "tamano": "11.76MB"
     }
   ]
 }
