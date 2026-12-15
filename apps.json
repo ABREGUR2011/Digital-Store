@@ -31,8 +31,17 @@
       "version": "2.0",
       "tamano": "5.18MB"
     },
-    {
+     {
       "id": 4,
+      "nombre": "TV Digital (TV Box Chinos)",
+      "descripcion": "Version Tv Box Chinos",
+      "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/TV.jpg",
+      "urlDescarga": "https://github.com/ABREGUR2011/tvapps/raw/refs/heads/main/apks/TV%20Verde%20Lite%202.0.apk",
+      "version": "2.0",
+      "tamano": "5.16MB"
+    },
+    {
+      "id": 5,
       "nombre": "Hyper Tv Launcher",
       "descripcion": "Launcher Propio",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/HyperTV%20Launcher.jpg",
@@ -41,7 +50,7 @@
       "tamano": "11.76MB"
     },
     {
-      "id": 5,
+      "id": 6,
       "nombre": "XML Movies TV",
       "descripcion": "Pelis y Series",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/mxl.png",
@@ -50,7 +59,7 @@
       "tamano": "41.94MB"
     },
     {
-      "id": 6,
+      "id": 7,
       "nombre": "XML Movies Celular",
       "descripcion": "Pelis y Series",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/mxl.png",
@@ -59,7 +68,7 @@
       "tamano": "40.72MB"
     },
     {
-      "id": 7,
+      "id": 8,
       "nombre": "SmartTube",
       "descripcion": "Youtube",
       "urlIcono": "https://raw.githubusercontent.com/ABREGUR2011/tvapps/main/icons/smarttube-icons-v0-p5j923xbk73f1.png",
